@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+expense_id,EXPENSE-0001,Synthetic identifier; preserve as text
+date,2026-01-01,ISO date/time
+category,Office,Category; fictional practice value
+amount,630,Amount; fictional practice value
+note,Office sample,Note; fictional practice value

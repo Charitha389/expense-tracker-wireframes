@@ -1,0 +1,2 @@
+expense_id,date,category,amount,note
+EXPENSE-9001,2026-01-25,,275,Synthetic: category left blank

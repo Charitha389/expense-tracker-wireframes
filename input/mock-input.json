@@ -1,0 +1,170 @@
+[
+  {
+    "expense_id": "EXPENSE-0001",
+    "date": "2026-01-01",
+    "category": "Office",
+    "amount": 630,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0002",
+    "date": "2026-01-02",
+    "category": "Accessories",
+    "amount": 876,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0003",
+    "date": "2026-01-03",
+    "category": "Accessories",
+    "amount": 152,
+    "note": "Meal sample"
+  },
+  {
+    "expense_id": "EXPENSE-0004",
+    "date": "2026-01-04",
+    "category": "Home",
+    "amount": 139,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0005",
+    "date": "2026-01-05",
+    "category": "Electronics",
+    "amount": 930,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0006",
+    "date": "2026-01-06",
+    "category": "Home",
+    "amount": 309,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0007",
+    "date": "2026-01-07",
+    "category": "Accessories",
+    "amount": 932,
+    "note": "Meal sample"
+  },
+  {
+    "expense_id": "EXPENSE-0008",
+    "date": "2026-01-08",
+    "category": "Home",
+    "amount": 969,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0009",
+    "date": "2026-01-09",
+    "category": "Office",
+    "amount": 808,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0010",
+    "date": "2026-01-10",
+    "category": "Electronics",
+    "amount": 741,
+    "note": "Meal sample"
+  },
+  {
+    "expense_id": "EXPENSE-0011",
+    "date": "2026-01-11",
+    "category": "Office",
+    "amount": 491,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0012",
+    "date": "2026-01-12",
+    "category": "Office",
+    "amount": 903,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0013",
+    "date": "2026-01-13",
+    "category": "Electronics",
+    "amount": 675,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0014",
+    "date": "2026-01-14",
+    "category": "Office",
+    "amount": 830,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0015",
+    "date": "2026-01-15",
+    "category": "Office",
+    "amount": 170,
+    "note": "Meal sample"
+  },
+  {
+    "expense_id": "EXPENSE-0016",
+    "date": "2026-01-16",
+    "category": "Accessories",
+    "amount": 984,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0017",
+    "date": "2026-01-17",
+    "category": "Home",
+    "amount": 561,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0018",
+    "date": "2026-01-18",
+    "category": "Accessories",
+    "amount": 650,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0019",
+    "date": "2026-01-19",
+    "category": "Office",
+    "amount": 101,
+    "note": "Meal sample"
+  },
+  {
+    "expense_id": "EXPENSE-0020",
+    "date": "2026-01-20",
+    "category": "Electronics",
+    "amount": 686,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0021",
+    "date": "2026-01-21",
+    "category": "Electronics",
+    "amount": 552,
+    "note": "Office sample"
+  },
+  {
+    "expense_id": "EXPENSE-0022",
+    "date": "2026-01-22",
+    "category": "Accessories",
+    "amount": 125,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0023",
+    "date": "2026-01-23",
+    "category": "Office",
+    "amount": 729,
+    "note": "Travel sample"
+  },
+  {
+    "expense_id": "EXPENSE-0024",
+    "date": "2026-01-24",
+    "category": "Electronics",
+    "amount": 523,
+    "note": "Meal sample"
+  }
+]
