@@ -1,0 +1,25 @@
+expense_id,date,category,amount,note
+EXPENSE-0001,2026-01-01,Office,630,Office sample
+EXPENSE-0002,2026-01-02,Accessories,876,Office sample
+EXPENSE-0003,2026-01-03,Accessories,152,Meal sample
+EXPENSE-0004,2026-01-04,Home,139,Office sample
+EXPENSE-0005,2026-01-05,Electronics,930,Office sample
+EXPENSE-0006,2026-01-06,Home,309,Office sample
+EXPENSE-0007,2026-01-07,Accessories,932,Meal sample
+EXPENSE-0008,2026-01-08,Home,969,Travel sample
+EXPENSE-0009,2026-01-09,Office,808,Travel sample
+EXPENSE-0010,2026-01-10,Electronics,741,Meal sample
+EXPENSE-0011,2026-01-11,Office,491,Office sample
+EXPENSE-0012,2026-01-12,Office,903,Travel sample
+EXPENSE-0013,2026-01-13,Electronics,675,Travel sample
+EXPENSE-0014,2026-01-14,Office,830,Office sample
+EXPENSE-0015,2026-01-15,Office,170,Meal sample
+EXPENSE-0016,2026-01-16,Accessories,984,Travel sample
+EXPENSE-0017,2026-01-17,Home,561,Office sample
+EXPENSE-0018,2026-01-18,Accessories,650,Office sample
+EXPENSE-0019,2026-01-19,Office,101,Meal sample
+EXPENSE-0020,2026-01-20,Electronics,686,Travel sample
+EXPENSE-0021,2026-01-21,Electronics,552,Office sample
+EXPENSE-0022,2026-01-22,Accessories,125,Travel sample
+EXPENSE-0023,2026-01-23,Office,729,Travel sample
+EXPENSE-0024,2026-01-24,Electronics,523,Meal sample
